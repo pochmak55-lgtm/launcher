@@ -1,14 +1,14 @@
 {
- "generated": "2026-11-29T11:43:56.221019+00:00",
+ "generated": "2026-11-30T13:16:41.973354+00:00",
  "runtimes": [
   {
    "major": 8,
    "platforms": {
     "windows-x64": {
-     "release": "jdk8u512-b09",
-     "url": "https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u512-b09/OpenJDK8U-jre_x64_windows_hotspot_8u512b09.zip",
-     "sha256": "ae1ae12f817d7735477c6555107eece73854da0654da69077309ef9bff0b78bf",
-     "size": 40124908
+     "release": "jdk8u514-b01",
+     "url": "https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u514-b01/OpenJDK8U-jre_x64_windows_hotspot_8u514b01.zip",
+     "sha256": "24c1162da5716dc261a57544a9a97ab302f5b3bd425ebea68769a39a29af3efe",
+     "size": 40149424
     },
     "linux-x64": {
      "release": "jdk8u514-b01",
